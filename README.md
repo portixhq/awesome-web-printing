@@ -198,6 +198,7 @@ Current browser support...
 - Print Labels
 - Print Kitchen Ticket
 - [Runnable examples by framework (vanilla JS, React, Vue)](https://github.com/portixhq/browser-printing-examples)
+- [Browser PDF crop marks vs. explicit trim and bleed boxes](https://kit.chcbz.net/print-size-check/asymmetric-bleed-guide.html#browser-print-crop-marks) — Compare a Paged.js/Chromium PDF and a separate declared-box control; crop marks in the preview do not establish PDF page-box declarations.
 
 ---
 
