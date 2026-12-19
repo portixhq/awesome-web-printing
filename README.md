@@ -196,6 +196,7 @@ Current browser support...
 - Print PDF
 - Print ESC/POS
 - Print Labels
+  - [ZPL Studio sample labels](https://zpl-viewer-seven.vercel.app/guides/zpl-examples/) — downloadable ZPL files with expected barcode values, page counts and dimensions for testing print integrations.
 - Print Kitchen Ticket
 - [Runnable examples by framework (vanilla JS, React, Vue)](https://github.com/portixhq/browser-printing-examples)
 
